@@ -1,4 +1,4 @@
-Hello, I'm just a small project maker who hops on a project every once an a while. My github is mainly if I want to share any projects I work on. I mostly work on microcontroller based devices at the moment but might start exploring linux aplications soon. But feel free to browse the few projects I have public.
+Hello, I'm just a small project maker who hops on a project every once an a while when i have free time. My github is mainly if I want to share any projects I work on. I mostly work on microcontroller based devices at the moment but might start exploring linux aplications soon. But feel free to browse the few projects I have public.
 ![snake](https://raw.githubusercontent.com/EricMichHarrison/EricMichHarrison/output/snake.svg)
 ![Daily Badge](https://badge.ava.kim/badge.svg?tz=America%2FToronto&pack=default&style=for-the-badge&color=961fc1)
 
